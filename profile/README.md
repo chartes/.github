@@ -27,7 +27,7 @@
 ### 📜 Applications & ressources / Applications & Resources
 
 - [Applications, éditions | Applications, Scholarly Editions, and Datasets](https://www.chartes.psl.eu/recherche/applications-editions-et-jeux-de-donnees)
-- [Données, API | Data, API | data.chartes.psl.eu](data.chartes.psl.eu)
+- [Données, API | Data, API | data.chartes.psl.eu](https://data.chartes.psl.eu/)
 
 ### 🤗 ENC-PSL organisation sur Hugging Face / ENC-PSL organisation on Hugging Face
 
