@@ -26,7 +26,8 @@
 
 ### 📜 Applications & ressources / Applications & Resources
 
-- [Applications, éditions et jeux de données | Applications, Scholarly Editions, and Datasets](https://www.chartes.psl.eu/recherche/applications-editions-et-jeux-de-donnees)
+- [Applications, éditions | Applications, Scholarly Editions, and Datasets](https://www.chartes.psl.eu/recherche/applications-editions-et-jeux-de-donnees)
+- [Données, API | Data, API | data.chartes.psl.eu](data.chartes.psl.eu)
 
 ### 🤗 ENC-PSL organisation sur Hugging Face / ENC-PSL organisation on Hugging Face
 
@@ -61,7 +62,7 @@
     >
     <br>
     <p style="margin: 10;">
-        You need to publish a scholarly digital edition?
+        You need to publish and work with a scholarly digital edition?
         Check <a href="https://github.com/dots-suite">DoTS-suite organisation</a>.
     </p>
 </div>
